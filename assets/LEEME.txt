@@ -1,0 +1,1 @@
+Coloca aquí tu fotografía personal y nómbrala foto-perfil.jpg. La página mostrará un avatar con iniciales DA mientras no exista la foto.

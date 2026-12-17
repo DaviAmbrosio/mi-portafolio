@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio académico de David Alejandro Ambrosio Anaya, estudiante de Ingeniería de Sistemas.">
+  <title>David Alejandro Ambrosio Anaya | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">DA</span><span>DAVID<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#inicio">Inicio</a></li>
+        <li><a class="nav-link" href="#perfil">Sobre mí</a></li>
+        <li><a class="nav-link" href="#habilidades">Habilidades</a></li>
+        <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="nav-cta" href="#contacto">Conversemos <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="pulse"></span> Estudiante de Ingeniería de Sistemas</div>
+        <p class="eyebrow">HOLA, SOY</p>
+        <h1>David Alejandro<br><span>Ambrosio Anaya</span></h1>
+        <p class="hero-description">Estudiante de <strong>Ingeniería de Sistemas</strong> — I ciclo. Me interesa la tecnología, la programación y la creación de soluciones digitales que aporten valor.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Ver proyectos <span>↓</span></a>
+          <a class="button button-ghost" href="#contacto">Contactarme <span>↗</span></a>
+        </div>
+        <div class="hero-social">
+          <span>PERFIL ACADÉMICO</span><span class="social-line"></span><span class="social-label">Aprendiendo · Creando · Mejorando</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-frame">
+          <img src="assets/foto-perfil.jpg" alt="Fotografía de David Alejandro Ambrosio Anaya" class="portrait" onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
+          <div class="photo-fallback" id="photoFallback"><span>DA</span><small>AGREGA TU FOTO</small></div>
+        </div>
+        <div class="floating-card card-top"><span class="card-icon">⌘</span><span><strong>Curiosidad</strong><small>Aprendizaje continuo</small></span></div>
+        <div class="floating-card card-bottom"><span class="card-icon blue-icon">✦</span><span><strong>En formación</strong><small>Ingeniería de Sistemas</small></span></div>
+        <div class="visual-caption">01 / PORTAFOLIO PERSONAL</div>
+      </div>
+      <a class="scroll-cue" href="#perfil"><span></span> DESLIZA PARA EXPLORAR</a>
+    </section>
+
+    <section class="section container" id="perfil">
+      <div class="section-heading reveal"><p class="eyebrow">01 — SOBRE MÍ</p><h2>Construyendo mi camino<br><span>en el mundo tecnológico.</span></h2></div>
+      <div class="about-grid">
+        <article class="about-text panel reveal">
+          <p class="lead">Soy estudiante de primer ciclo de Ingeniería de Sistemas en la Universidad Autónoma del Perú.</p>
+          <p>Me encuentro desarrollando mis conocimientos y habilidades en el área tecnológica. Considero que la constancia, la creatividad y la disposición para aprender son fundamentales para crecer profesionalmente.</p>
+          <p>Mi objetivo es fortalecer mis bases en programación y desarrollar proyectos que me permitan aplicar lo aprendido en situaciones reales.</p>
+        </article>
+        <div class="facts-grid reveal">
+          <div class="fact-card"><span class="fact-number">01</span><strong>Formación</strong><small>I ciclo universitario</small></div>
+          <div class="fact-card"><span class="fact-number">02</span><strong>Enfoque</strong><small>Programación y tecnología</small></div>
+          <div class="fact-card"><span class="fact-number">03</span><strong>Actitud</strong><small>Aprendizaje constante</small></div>
+          <div class="fact-card"><span class="fact-number">04</span><strong>Objetivo</strong><small>Crear soluciones digitales</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="habilidades">
+      <div class="section-heading reveal"><p class="eyebrow">02 — HABILIDADES</p><h2>Herramientas para<br><span>seguir aprendiendo.</span></h2><p class="section-intro">Estas son áreas de aprendizaje e interés que forman parte de mi desarrollo académico.</p></div>
+      <div class="skills-grid reveal">
+        <article class="skill-card"><div class="skill-symbol">&lt;/&gt;</div><h3>HTML</h3><p>Estructura y organización de páginas web.</p><span class="skill-tag">En aprendizaje</span></article>
+        <article class="skill-card"><div class="skill-symbol">✳</div><h3>CSS</h3><p>Estilos, diseño visual y adaptación responsive.</p><span class="skill-tag">En aprendizaje</span></article>
+        <article class="skill-card"><div class="skill-symbol">JS</div><h3>JavaScript</h3><p>Fundamentos de lógica e interactividad web.</p><span class="skill-tag">En aprendizaje</span></article>
+        <article class="skill-card"><div class="skill-symbol">⌘</div><h3>Git y GitHub</h3><p>Control de versiones y publicación de proyectos.</p><span class="skill-tag">En aprendizaje</span></article>
+      </div>
+      <p class="note"><span>✦</span> Las habilidades se presentan como áreas de formación inicial; actualízalas conforme avances en tus cursos.</p>
+    </section>
+
+    <section class="section container" id="proyectos">
+      <div class="section-heading reveal"><p class="eyebrow">03 — PROYECTOS</p><h2>Práctica que se convierte<br><span>en experiencia.</span></h2><p class="section-intro">Una selección de trabajos académicos y ejercicios que iré ampliando durante mi formación.</p></div>
+      <div class="projects-grid reveal">
+        <article class="project-card">
+          <div class="project-art art-one"><span class="art-label">01 / WEB</span><div class="browser-art"><i></i><i></i><i></i><b>Mi primera<br>página web.</b><span></span></div></div>
+          <div class="project-info"><div><span class="project-type">PROYECTO ACADÉMICO</span><h3>Portafolio personal</h3></div><span class="project-arrow">↗</span></div>
+          <p>Diseño y desarrollo de una página personal utilizando HTML, CSS y JavaScript.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-two"><span class="art-label">02 / LEARNING</span><div class="code-art"><span>01</span><span>02</span><span>03</span><strong>APRENDER<br>HACIENDO<span>.</span></strong><small>IDEAS → CÓDIGO → SOLUCIONES</small></div></div>
+          <div class="project-info"><div><span class="project-type">EN DESARROLLO</span><h3>Prácticas de programación</h3></div><span class="project-arrow">↗</span></div>
+          <p>Ejercicios iniciales para fortalecer el pensamiento lógico y la resolución de problemas.</p>
+          <div class="project-tags"><span>Lógica</span><span>Algoritmos</span><span>Práctica</span></div>
+        </article>
+      </div>
+      <p class="note"><span>✦</span> Reemplaza o amplía estos ejemplos con tus trabajos reales del curso antes de presentar el portafolio.</p>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-content reveal">
+        <p class="eyebrow">04 — CONTACTO</p>
+        <h2>Las buenas ideas<br>empiezan con una <span>conversación.</span></h2>
+        <p>Estoy abierto a conectar, aprender y compartir experiencias relacionadas con la tecnología.</p>
+        <a class="button button-primary email-button" href="mailto:dambrosioa@autonoma.edu.pe">dambrosioa@autonoma.edu.pe <span>↗</span></a>
+        <div class="contact-meta"><span>DAVID ALEJANDRO AMBROSIO ANAYA</span><span>INGENIERÍA DE SISTEMAS · I CICLO</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#inicio"><span class="brand-mark">DA</span><span>DAVID<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> David Alejandro Ambrosio Anaya. Portafolio académico.</p><a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a></footer>
+</body>
+</html>
